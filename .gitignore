@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/bot.pid
+/bot.log
+/dry-run-console.log
+/dry-run-console.err.log
+/arb_state.json
+/risk_state.json
+/orders.jsonl
+
+# Mode-isolated runtime data and the single-instance lock
+/data/
+/.instance.lock
